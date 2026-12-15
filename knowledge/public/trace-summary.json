@@ -1,0 +1,70 @@
+{
+  "flow": [
+    {
+      "from": "SR-01..SR-30",
+      "step": "SOURCE",
+      "to": "nodes-concepts"
+    },
+    {
+      "from": "dataset-card",
+      "step": "G3_APPROVAL",
+      "to": "g3-approval"
+    },
+    {
+      "from": "g3-approval",
+      "step": "VIEW",
+      "to": "views"
+    },
+    {
+      "from": "nodes-concepts",
+      "step": "CONCEPT",
+      "to": "ontology-concepts"
+    },
+    {
+      "from": "ontology-concepts",
+      "step": "CQ",
+      "to": "tb00-cqs"
+    },
+    {
+      "from": "tb00-cases",
+      "step": "CONTRACT",
+      "to": "tb02-contract"
+    },
+    {
+      "from": "tb00-cqs",
+      "step": "TB00",
+      "to": "tb00-cases"
+    },
+    {
+      "from": "tb02-contract",
+      "step": "ORACLE",
+      "to": "tb02-oracle"
+    },
+    {
+      "from": "tb02-oracle",
+      "step": "TRUTH",
+      "to": "tb02-truth"
+    },
+    {
+      "from": "tb02-truth",
+      "step": "INSTANCE_MANIFEST",
+      "to": "tb08-instances"
+    },
+    {
+      "from": "tb08-instances",
+      "step": "RUN_MANIFEST",
+      "to": "tb08-runs"
+    },
+    {
+      "from": "tb08-report",
+      "step": "DATASET_CARD",
+      "to": "dataset-card"
+    },
+    {
+      "from": "tb08-runs",
+      "step": "RESULT",
+      "to": "tb08-report"
+    }
+  ],
+  "schema_version": "TI-PUBLIC-TRACE@1"
+}

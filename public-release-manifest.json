@@ -1,0 +1,96 @@
+{
+  "files": [
+    {
+      "bytes": 511,
+      "eligibility_status": "ELIGIBLE_CANDIDATE",
+      "path": "LICENSE",
+      "publication_rights": "PUBLIC_PAGE_ALLOWED",
+      "release_authorization": "PENDING_OWNER",
+      "rights_basis": "LICENSE_DECISION_REQUIRED",
+      "sha256": "18c8823cb7a208561f7e86995bf8f182e09af7a2cc39b2e6cdb69ccfa7c8ac05"
+    },
+    {
+      "bytes": 441,
+      "eligibility_status": "ELIGIBLE_CANDIDATE",
+      "path": "NOTICE.md",
+      "publication_rights": "PUBLIC_PAGE_ALLOWED",
+      "release_authorization": "PENDING_OWNER",
+      "rights_basis": "OWNER_DOC_SUMMARY",
+      "sha256": "a9410d96916756d9655a7c607eee46b7b9837eadc98b0704c777bbf7c9389e04"
+    },
+    {
+      "bytes": 1126,
+      "eligibility_status": "ELIGIBLE_CANDIDATE",
+      "path": "README.md",
+      "publication_rights": "PUBLIC_PAGE_ALLOWED",
+      "release_authorization": "PENDING_OWNER",
+      "rights_basis": "OWNER_DOC_SUMMARY",
+      "sha256": "b7ead4a9ea23e1d0ad4ee702b6fdca9d1fca041e89380f117f8f1d89689f2d0e"
+    },
+    {
+      "bytes": 25726,
+      "eligibility_status": "ELIGIBLE_CANDIDATE",
+      "path": "knowledge/public/cards.json",
+      "publication_rights": "PUBLIC_PAGE_ALLOWED",
+      "release_authorization": "PENDING_OWNER",
+      "rights_basis": "OWNER_DOC_SUMMARY",
+      "sha256": "38bb892a10e6c9a151cd38087c399cdf5c596d0528cfa16bf68a0950b5972303"
+    },
+    {
+      "bytes": 508,
+      "eligibility_status": "ELIGIBLE_CANDIDATE",
+      "path": "knowledge/public/facts.json",
+      "publication_rights": "PUBLIC_PAGE_ALLOWED",
+      "release_authorization": "PENDING_OWNER",
+      "rights_basis": "BENCHMARK_AGGREGATE",
+      "sha256": "83c405bb706923a1d7ea53324792a4051e25b8adb54936648d32d1c14a2ed54e"
+    },
+    {
+      "bytes": 2564,
+      "eligibility_status": "ELIGIBLE_CANDIDATE",
+      "path": "knowledge/public/projects.json",
+      "publication_rights": "PUBLIC_PAGE_ALLOWED",
+      "release_authorization": "PENDING_OWNER",
+      "rights_basis": "PROJECT_INDEX",
+      "sha256": "943800ac60814ff006fb177f87e1197fc5f3b3a2f18f180c3deadad33bbb92fc"
+    },
+    {
+      "bytes": 5539,
+      "eligibility_status": "ELIGIBLE_CANDIDATE",
+      "path": "knowledge/public/sources.json",
+      "publication_rights": "PUBLIC_BIBLIO_ONLY",
+      "release_authorization": "PENDING_OWNER",
+      "rights_basis": "BIBLIO_ONLY",
+      "sha256": "d2b5c0e22ef025e6e0660da343fb68b4684cae015b54461735455c6fb091fe6b"
+    },
+    {
+      "bytes": 1289,
+      "eligibility_status": "ELIGIBLE_CANDIDATE",
+      "path": "knowledge/public/trace-summary.json",
+      "publication_rights": "PUBLIC_PAGE_ALLOWED",
+      "release_authorization": "PENDING_OWNER",
+      "rights_basis": "PUBLIC_TRACE_SUMMARY",
+      "sha256": "41d0f9c8f818fd416e3214b1e92f819394a065feaec8114edf8d161209bb7365"
+    },
+    {
+      "bytes": 9341,
+      "eligibility_status": "ELIGIBLE_CANDIDATE",
+      "path": "site/index.html",
+      "publication_rights": "PUBLIC_PAGE_ALLOWED",
+      "release_authorization": "PENDING_OWNER",
+      "rights_basis": "PUBLIC_SITE",
+      "sha256": "a9f71b80da84d6e9a463842bcbadb5307dc0f6df3d1d48c427d5f6bf6acf462a"
+    },
+    {
+      "bytes": 6771,
+      "eligibility_status": "ELIGIBLE_CANDIDATE",
+      "path": "tools/build_public_site.py",
+      "publication_rights": "PUBLIC_PAGE_ALLOWED",
+      "release_authorization": "PENDING_OWNER",
+      "rights_basis": "PUBLIC_BUILDER",
+      "sha256": "a8f0bc730930c0ce71c4409fb9fcea7b049996b5c215b9fefe293b09205895bf"
+    }
+  ],
+  "release_id": "TI-PUBLIC-E-001",
+  "schema_version": "TI-PUBLIC-MANIFEST@1"
+}

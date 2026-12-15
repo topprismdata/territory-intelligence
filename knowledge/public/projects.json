@@ -1,0 +1,91 @@
+[
+  {
+    "compatibility_status": "CANDIDATE_COMPATIBLE",
+    "conflicts": [
+      "C02",
+      "C03"
+    ],
+    "limitations": [
+      "粒度为表示层,不反向定义 L1"
+    ],
+    "project_id": "Territory-IR",
+    "repo": "topprismdata/Territory-IR",
+    "revision": "b5330805acdf0baf5595114432f279c53eb1a92d",
+    "role": "围栏/基本单元片集合转换与重演(只读)",
+    "semantic_mappings": [
+      {
+        "local_concept_id": "basic_unit_fence",
+        "mapping_status": "CANDIDATE_MAPPED",
+        "upstream_concept": "BasicUnitFence"
+      }
+    ]
+  },
+  {
+    "compatibility_status": "CANDIDATE_COMPATIBLE",
+    "conflicts": [
+      "C01",
+      "C03"
+    ],
+    "limitations": [
+      "候选语义,非权威定义;不接管上游规范"
+    ],
+    "project_id": "prism-ontology",
+    "repo": "topprismdata/prism-ontology",
+    "revision": "5dc427c60b1d98431c47647f7489b574c8a6c61f",
+    "role": "L0 共享语义/Profile 上游(只读)",
+    "semantic_mappings": [
+      {
+        "local_concept_id": "account",
+        "mapping_status": "CANDIDATE_MAPPED",
+        "upstream_concept": "prism:sales/CustomerAccount"
+      },
+      {
+        "local_concept_id": "outlet",
+        "mapping_status": "CANDIDATE_MAPPED",
+        "upstream_concept": "prism:outlet/Outlet"
+      }
+    ]
+  },
+  {
+    "compatibility_status": "CANDIDATE_COMPATIBLE",
+    "conflicts": [
+      "C01",
+      "C02"
+    ],
+    "limitations": [
+      "经销商多不连续簇可表达不等于通过单组验收"
+    ],
+    "project_id": "sales-resource-allocation-framework",
+    "repo": "topprismdata/sales-resource-allocation-framework",
+    "revision": "30b4553b87c74cbcd40a4243e40cb24e49d5bd4a",
+    "role": "责任/指派/片区上游语义(只读)",
+    "semantic_mappings": [
+      {
+        "local_concept_id": "responsibility",
+        "mapping_status": "CANDIDATE_MAPPED",
+        "upstream_concept": "Territory/Responsibility/Assignment"
+      }
+    ]
+  },
+  {
+    "compatibility_status": "ADAPTER_ONLY",
+    "conflicts": [
+      "C02",
+      "C04"
+    ],
+    "limitations": [
+      "CTDP 外部实现与许可未核实;不迁代码、不做性能比较"
+    ],
+    "project_id": "territory-planner",
+    "repo": "topprismdata/territory-planner",
+    "revision": "34242d1132433ab3cd323933580676f69da5a1ca",
+    "role": "片区验收候选适配入口(只读)",
+    "semantic_mappings": [
+      {
+        "local_concept_id": "territory",
+        "mapping_status": "CANDIDATE_MAPPED",
+        "upstream_concept": "evaluation acceptance"
+      }
+    ]
+  }
+]

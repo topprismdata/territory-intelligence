@@ -1,0 +1,812 @@
+[
+  {
+    "card_id": "E-C01",
+    "claims": [
+      {
+        "evidence_level": "ONTOLOGY_CANDIDATE",
+        "locator": "knowledge/public/cards.json#概念候选投影",
+        "publication_rights": "PUBLIC_BIBLIO_ONLY",
+        "source_refs": [
+          "SR-05"
+        ],
+        "text": "企业客户账户实体(prism:sales/CustomerAccount);客户侧聚合单位,与销售点 Outlet 不同概念。"
+      },
+      {
+        "evidence_level": "ONTOLOGY_CANDIDATE",
+        "locator": "knowledge/public/cards.json#概念候选投影",
+        "publication_rights": "PUBLIC_BIBLIO_ONLY",
+        "source_refs": [
+          "SR-07"
+        ],
+        "text": "该概念由冻结本体登记为 CANDIDATE,仅在候选语义范围内使用;不宣称权威定义已冻结。"
+      }
+    ],
+    "concepts": [
+      "account"
+    ],
+    "limitations": [
+      "仅为候选本体概念,不升级为权威定义;开放语义冲突保持原状。"
+    ],
+    "source_refs": [
+      {
+        "locator": "DOI 10.1006/knac.1993.1008 (书目级)",
+        "sr_id": "SR-05"
+      },
+      {
+        "locator": "W3C SHACL Recommendation Abstract",
+        "sr_id": "SR-07"
+      }
+    ],
+    "status": "CANDIDATE",
+    "summary": "企业客户账户实体(prism:sales/CustomerAccount);客户侧聚合单位,与销售点 Outlet 不同概念。",
+    "title": "概念卡 · account",
+    "type": "CONCEPT"
+  },
+  {
+    "card_id": "E-C02",
+    "claims": [
+      {
+        "evidence_level": "ONTOLOGY_CANDIDATE",
+        "locator": "knowledge/public/cards.json#概念候选投影",
+        "publication_rights": "PUBLIC_BIBLIO_ONLY",
+        "source_refs": [
+          "SR-05"
+        ],
+        "text": "商业售点实体(prism:outlet/Outlet);划分类 CQ 的成员对象,不与客户账户混同。"
+      },
+      {
+        "evidence_level": "ONTOLOGY_CANDIDATE",
+        "locator": "knowledge/public/cards.json#概念候选投影",
+        "publication_rights": "PUBLIC_BIBLIO_ONLY",
+        "source_refs": [
+          "SR-07"
+        ],
+        "text": "该概念由冻结本体登记为 CANDIDATE,仅在候选语义范围内使用;不宣称权威定义已冻结。"
+      }
+    ],
+    "concepts": [
+      "outlet"
+    ],
+    "limitations": [
+      "仅为候选本体概念,不升级为权威定义;开放语义冲突保持原状。"
+    ],
+    "source_refs": [
+      {
+        "locator": "DOI 10.1006/knac.1993.1008 (书目级)",
+        "sr_id": "SR-05"
+      },
+      {
+        "locator": "W3C SHACL Recommendation Abstract",
+        "sr_id": "SR-07"
+      }
+    ],
+    "status": "CANDIDATE",
+    "summary": "商业售点实体(prism:outlet/Outlet);划分类 CQ 的成员对象,不与客户账户混同。",
+    "title": "概念卡 · outlet",
+    "type": "CONCEPT"
+  },
+  {
+    "card_id": "E-C03",
+    "claims": [
+      {
+        "evidence_level": "ONTOLOGY_CANDIDATE",
+        "locator": "knowledge/public/cards.json#概念候选投影",
+        "publication_rights": "PUBLIC_BIBLIO_ONLY",
+        "source_refs": [
+          "SR-05"
+        ],
+        "text": "覆盖语义锚:覆盖需求、覆盖承诺、覆盖状态须为不同概念,不可混用。"
+      },
+      {
+        "evidence_level": "ONTOLOGY_CANDIDATE",
+        "locator": "knowledge/public/cards.json#概念候选投影",
+        "publication_rights": "PUBLIC_BIBLIO_ONLY",
+        "source_refs": [
+          "SR-07"
+        ],
+        "text": "该概念由冻结本体登记为 CANDIDATE,仅在候选语义范围内使用;不宣称权威定义已冻结。"
+      }
+    ],
+    "concepts": [
+      "coverage"
+    ],
+    "limitations": [
+      "仅为候选本体概念,不升级为权威定义;开放语义冲突保持原状。"
+    ],
+    "source_refs": [
+      {
+        "locator": "DOI 10.1006/knac.1993.1008 (书目级)",
+        "sr_id": "SR-05"
+      },
+      {
+        "locator": "W3C SHACL Recommendation Abstract",
+        "sr_id": "SR-07"
+      }
+    ],
+    "status": "CANDIDATE",
+    "summary": "覆盖语义锚:覆盖需求、覆盖承诺、覆盖状态须为不同概念,不可混用。",
+    "title": "概念卡 · coverage",
+    "type": "CONCEPT"
+  },
+  {
+    "card_id": "E-C04",
+    "claims": [
+      {
+        "evidence_level": "ONTOLOGY_CANDIDATE",
+        "locator": "knowledge/public/cards.json#概念候选投影",
+        "publication_rights": "PUBLIC_BIBLIO_ONLY",
+        "source_refs": [
+          "SR-05"
+        ],
+        "text": "销售责任实体;Territory 包含 Responsibility,空间片集合不能单独标识责任(C01 挂起)。"
+      },
+      {
+        "evidence_level": "ONTOLOGY_CANDIDATE",
+        "locator": "knowledge/public/cards.json#概念候选投影",
+        "publication_rights": "PUBLIC_BIBLIO_ONLY",
+        "source_refs": [
+          "SR-07"
+        ],
+        "text": "该概念由冻结本体登记为 CANDIDATE,仅在候选语义范围内使用;不宣称权威定义已冻结。"
+      }
+    ],
+    "concepts": [
+      "responsibility"
+    ],
+    "limitations": [
+      "仅为候选本体概念,不升级为权威定义;开放语义冲突保持原状。"
+    ],
+    "source_refs": [
+      {
+        "locator": "DOI 10.1006/knac.1993.1008 (书目级)",
+        "sr_id": "SR-05"
+      },
+      {
+        "locator": "W3C SHACL Recommendation Abstract",
+        "sr_id": "SR-07"
+      }
+    ],
+    "status": "CANDIDATE",
+    "summary": "销售责任实体;Territory 包含 Responsibility,空间片集合不能单独标识责任(C01 挂起)。",
+    "title": "概念卡 · responsibility",
+    "type": "CONCEPT"
+  },
+  {
+    "card_id": "E-C05",
+    "claims": [
+      {
+        "evidence_level": "ONTOLOGY_CANDIDATE",
+        "locator": "knowledge/public/cards.json#概念候选投影",
+        "publication_rights": "PUBLIC_BIBLIO_ONLY",
+        "source_refs": [
+          "SR-05"
+        ],
+        "text": "指派实体(DeploymentAssignment/ResponsibilityAssignment);是否唯一、是否以空间包含为前提待裁决。"
+      },
+      {
+        "evidence_level": "ONTOLOGY_CANDIDATE",
+        "locator": "knowledge/public/cards.json#概念候选投影",
+        "publication_rights": "PUBLIC_BIBLIO_ONLY",
+        "source_refs": [
+          "SR-07"
+        ],
+        "text": "该概念由冻结本体登记为 CANDIDATE,仅在候选语义范围内使用;不宣称权威定义已冻结。"
+      }
+    ],
+    "concepts": [
+      "assignment"
+    ],
+    "limitations": [
+      "仅为候选本体概念,不升级为权威定义;开放语义冲突保持原状。"
+    ],
+    "source_refs": [
+      {
+        "locator": "DOI 10.1006/knac.1993.1008 (书目级)",
+        "sr_id": "SR-05"
+      },
+      {
+        "locator": "W3C SHACL Recommendation Abstract",
+        "sr_id": "SR-07"
+      }
+    ],
+    "status": "CANDIDATE",
+    "summary": "指派实体(DeploymentAssignment/ResponsibilityAssignment);是否唯一、是否以空间包含为前提待裁决。",
+    "title": "概念卡 · assignment",
+    "type": "CONCEPT"
+  },
+  {
+    "card_id": "E-C06",
+    "claims": [
+      {
+        "evidence_level": "ONTOLOGY_CANDIDATE",
+        "locator": "knowledge/public/cards.json#概念候选投影",
+        "publication_rights": "PUBLIC_BIBLIO_ONLY",
+        "source_refs": [
+          "SR-05"
+        ],
+        "text": "销售责任辖区(prism:outlet/Territory);GeoUnit=Territory;与空间投影不同概念,连通判据按场景(C02)。"
+      },
+      {
+        "evidence_level": "ONTOLOGY_CANDIDATE",
+        "locator": "knowledge/public/cards.json#概念候选投影",
+        "publication_rights": "PUBLIC_BIBLIO_ONLY",
+        "source_refs": [
+          "SR-07"
+        ],
+        "text": "该概念由冻结本体登记为 CANDIDATE,仅在候选语义范围内使用;不宣称权威定义已冻结。"
+      }
+    ],
+    "concepts": [
+      "territory"
+    ],
+    "limitations": [
+      "仅为候选本体概念,不升级为权威定义;开放语义冲突保持原状。"
+    ],
+    "source_refs": [
+      {
+        "locator": "DOI 10.1006/knac.1993.1008 (书目级)",
+        "sr_id": "SR-05"
+      },
+      {
+        "locator": "W3C SHACL Recommendation Abstract",
+        "sr_id": "SR-07"
+      }
+    ],
+    "status": "CANDIDATE",
+    "summary": "销售责任辖区(prism:outlet/Territory);GeoUnit=Territory;与空间投影不同概念,连通判据按场景(C02)。",
+    "title": "概念卡 · territory",
+    "type": "CONCEPT"
+  },
+  {
+    "card_id": "E-C07",
+    "claims": [
+      {
+        "evidence_level": "ONTOLOGY_CANDIDATE",
+        "locator": "knowledge/public/cards.json#概念候选投影",
+        "publication_rights": "PUBLIC_BIBLIO_ONLY",
+        "source_refs": [
+          "SR-05"
+        ],
+        "text": "空间投影(Graph/Problem Projection);表示层,不等于 Territory 概念本身。"
+      },
+      {
+        "evidence_level": "ONTOLOGY_CANDIDATE",
+        "locator": "knowledge/public/cards.json#概念候选投影",
+        "publication_rights": "PUBLIC_BIBLIO_ONLY",
+        "source_refs": [
+          "SR-07"
+        ],
+        "text": "该概念由冻结本体登记为 CANDIDATE,仅在候选语义范围内使用;不宣称权威定义已冻结。"
+      }
+    ],
+    "concepts": [
+      "spatial_projection"
+    ],
+    "limitations": [
+      "仅为候选本体概念,不升级为权威定义;开放语义冲突保持原状。"
+    ],
+    "source_refs": [
+      {
+        "locator": "DOI 10.1006/knac.1993.1008 (书目级)",
+        "sr_id": "SR-05"
+      },
+      {
+        "locator": "W3C SHACL Recommendation Abstract",
+        "sr_id": "SR-07"
+      }
+    ],
+    "status": "CANDIDATE",
+    "summary": "空间投影(Graph/Problem Projection);表示层,不等于 Territory 概念本身。",
+    "title": "概念卡 · spatial_projection",
+    "type": "CONCEPT"
+  },
+  {
+    "card_id": "E-C08",
+    "claims": [
+      {
+        "evidence_level": "ONTOLOGY_CANDIDATE",
+        "locator": "knowledge/public/cards.json#概念候选投影",
+        "publication_rights": "PUBLIC_BIBLIO_ONLY",
+        "source_refs": [
+          "SR-05"
+        ],
+        "text": "基本单元片集合+文字描述(Territory-IR);统一铺盖 U 与原子单元片之分;连通簇约束按场景(C02)。"
+      },
+      {
+        "evidence_level": "ONTOLOGY_CANDIDATE",
+        "locator": "knowledge/public/cards.json#概念候选投影",
+        "publication_rights": "PUBLIC_BIBLIO_ONLY",
+        "source_refs": [
+          "SR-07"
+        ],
+        "text": "该概念由冻结本体登记为 CANDIDATE,仅在候选语义范围内使用;不宣称权威定义已冻结。"
+      }
+    ],
+    "concepts": [
+      "basic_unit_fence"
+    ],
+    "limitations": [
+      "仅为候选本体概念,不升级为权威定义;开放语义冲突保持原状。"
+    ],
+    "source_refs": [
+      {
+        "locator": "DOI 10.1006/knac.1993.1008 (书目级)",
+        "sr_id": "SR-05"
+      },
+      {
+        "locator": "W3C SHACL Recommendation Abstract",
+        "sr_id": "SR-07"
+      }
+    ],
+    "status": "CANDIDATE",
+    "summary": "基本单元片集合+文字描述(Territory-IR);统一铺盖 U 与原子单元片之分;连通簇约束按场景(C02)。",
+    "title": "概念卡 · basic_unit_fence",
+    "type": "CONCEPT"
+  },
+  {
+    "card_id": "E-C09",
+    "claims": [
+      {
+        "evidence_level": "ONTOLOGY_CANDIDATE",
+        "locator": "knowledge/public/cards.json#概念候选投影",
+        "publication_rights": "PUBLIC_BIBLIO_ONLY",
+        "source_refs": [
+          "SR-05"
+        ],
+        "text": "生效时态字段族:valid_time 与 as_of_valid_time;指派须有生效区间,重叠须处理。"
+      },
+      {
+        "evidence_level": "ONTOLOGY_CANDIDATE",
+        "locator": "knowledge/public/cards.json#概念候选投影",
+        "publication_rights": "PUBLIC_BIBLIO_ONLY",
+        "source_refs": [
+          "SR-07"
+        ],
+        "text": "该概念由冻结本体登记为 CANDIDATE,仅在候选语义范围内使用;不宣称权威定义已冻结。"
+      }
+    ],
+    "concepts": [
+      "valid_time"
+    ],
+    "limitations": [
+      "仅为候选本体概念,不升级为权威定义;开放语义冲突保持原状。"
+    ],
+    "source_refs": [
+      {
+        "locator": "DOI 10.1006/knac.1993.1008 (书目级)",
+        "sr_id": "SR-05"
+      },
+      {
+        "locator": "W3C SHACL Recommendation Abstract",
+        "sr_id": "SR-07"
+      }
+    ],
+    "status": "CANDIDATE",
+    "summary": "生效时态字段族:valid_time 与 as_of_valid_time;指派须有生效区间,重叠须处理。",
+    "title": "概念卡 · valid_time",
+    "type": "CONCEPT"
+  },
+  {
+    "card_id": "E-C10",
+    "claims": [
+      {
+        "evidence_level": "ONTOLOGY_CANDIDATE",
+        "locator": "knowledge/public/cards.json#概念候选投影",
+        "publication_rights": "PUBLIC_BIBLIO_ONLY",
+        "source_refs": [
+          "SR-05"
+        ],
+        "text": "溯源(§30 Provenance):来源与取回时间须显式;解析完备性另册。"
+      },
+      {
+        "evidence_level": "ONTOLOGY_CANDIDATE",
+        "locator": "knowledge/public/cards.json#概念候选投影",
+        "publication_rights": "PUBLIC_BIBLIO_ONLY",
+        "source_refs": [
+          "SR-07"
+        ],
+        "text": "该概念由冻结本体登记为 CANDIDATE,仅在候选语义范围内使用;不宣称权威定义已冻结。"
+      }
+    ],
+    "concepts": [
+      "provenance"
+    ],
+    "limitations": [
+      "仅为候选本体概念,不升级为权威定义;开放语义冲突保持原状。"
+    ],
+    "source_refs": [
+      {
+        "locator": "DOI 10.1006/knac.1993.1008 (书目级)",
+        "sr_id": "SR-05"
+      },
+      {
+        "locator": "W3C SHACL Recommendation Abstract",
+        "sr_id": "SR-07"
+      }
+    ],
+    "status": "CANDIDATE",
+    "summary": "溯源(§30 Provenance):来源与取回时间须显式;解析完备性另册。",
+    "title": "概念卡 · provenance",
+    "type": "CONCEPT"
+  },
+  {
+    "card_id": "E-C11",
+    "claims": [
+      {
+        "evidence_level": "ONTOLOGY_CANDIDATE",
+        "locator": "knowledge/public/cards.json#概念候选投影",
+        "publication_rights": "PUBLIC_BIBLIO_ONLY",
+        "source_refs": [
+          "SR-05"
+        ],
+        "text": "数据证据实体(prism:core/Evidence);缺失证据不得推出命题为假;过期支撑须显式比较。"
+      },
+      {
+        "evidence_level": "ONTOLOGY_CANDIDATE",
+        "locator": "knowledge/public/cards.json#概念候选投影",
+        "publication_rights": "PUBLIC_BIBLIO_ONLY",
+        "source_refs": [
+          "SR-07"
+        ],
+        "text": "该概念由冻结本体登记为 CANDIDATE,仅在候选语义范围内使用;不宣称权威定义已冻结。"
+      }
+    ],
+    "concepts": [
+      "evidence"
+    ],
+    "limitations": [
+      "仅为候选本体概念,不升级为权威定义;开放语义冲突保持原状。"
+    ],
+    "source_refs": [
+      {
+        "locator": "DOI 10.1006/knac.1993.1008 (书目级)",
+        "sr_id": "SR-05"
+      },
+      {
+        "locator": "W3C SHACL Recommendation Abstract",
+        "sr_id": "SR-07"
+      }
+    ],
+    "status": "CANDIDATE",
+    "summary": "数据证据实体(prism:core/Evidence);缺失证据不得推出命题为假;过期支撑须显式比较。",
+    "title": "概念卡 · evidence",
+    "type": "CONCEPT"
+  },
+  {
+    "card_id": "E-C12",
+    "claims": [
+      {
+        "evidence_level": "ONTOLOGY_CANDIDATE",
+        "locator": "knowledge/public/cards.json#概念候选投影",
+        "publication_rights": "PUBLIC_BIBLIO_ONLY",
+        "source_refs": [
+          "SR-05"
+        ],
+        "text": "事实断言(§27 Assertion Model/Assertion);与观测、估计、承诺为四类可区分断言。"
+      },
+      {
+        "evidence_level": "ONTOLOGY_CANDIDATE",
+        "locator": "knowledge/public/cards.json#概念候选投影",
+        "publication_rights": "PUBLIC_BIBLIO_ONLY",
+        "source_refs": [
+          "SR-07"
+        ],
+        "text": "该概念由冻结本体登记为 CANDIDATE,仅在候选语义范围内使用;不宣称权威定义已冻结。"
+      }
+    ],
+    "concepts": [
+      "fact"
+    ],
+    "limitations": [
+      "仅为候选本体概念,不升级为权威定义;开放语义冲突保持原状。"
+    ],
+    "source_refs": [
+      {
+        "locator": "DOI 10.1006/knac.1993.1008 (书目级)",
+        "sr_id": "SR-05"
+      },
+      {
+        "locator": "W3C SHACL Recommendation Abstract",
+        "sr_id": "SR-07"
+      }
+    ],
+    "status": "CANDIDATE",
+    "summary": "事实断言(§27 Assertion Model/Assertion);与观测、估计、承诺为四类可区分断言。",
+    "title": "概念卡 · fact",
+    "type": "CONCEPT"
+  },
+  {
+    "card_id": "E-C13",
+    "claims": [
+      {
+        "evidence_level": "ONTOLOGY_CANDIDATE",
+        "locator": "knowledge/public/cards.json#概念候选投影",
+        "publication_rights": "PUBLIC_BIBLIO_ONLY",
+        "source_refs": [
+          "SR-05"
+        ],
+        "text": "客观观测实体(prism:core/Observation);观测与事件须分离,区别于推导估计。"
+      },
+      {
+        "evidence_level": "ONTOLOGY_CANDIDATE",
+        "locator": "knowledge/public/cards.json#概念候选投影",
+        "publication_rights": "PUBLIC_BIBLIO_ONLY",
+        "source_refs": [
+          "SR-07"
+        ],
+        "text": "该概念由冻结本体登记为 CANDIDATE,仅在候选语义范围内使用;不宣称权威定义已冻结。"
+      }
+    ],
+    "concepts": [
+      "observation"
+    ],
+    "limitations": [
+      "仅为候选本体概念,不升级为权威定义;开放语义冲突保持原状。"
+    ],
+    "source_refs": [
+      {
+        "locator": "DOI 10.1006/knac.1993.1008 (书目级)",
+        "sr_id": "SR-05"
+      },
+      {
+        "locator": "W3C SHACL Recommendation Abstract",
+        "sr_id": "SR-07"
+      }
+    ],
+    "status": "CANDIDATE",
+    "summary": "客观观测实体(prism:core/Observation);观测与事件须分离,区别于推导估计。",
+    "title": "概念卡 · observation",
+    "type": "CONCEPT"
+  },
+  {
+    "card_id": "E-C14",
+    "claims": [
+      {
+        "evidence_level": "ONTOLOGY_CANDIDATE",
+        "locator": "knowledge/public/cards.json#概念候选投影",
+        "publication_rights": "PUBLIC_BIBLIO_ONLY",
+        "source_refs": [
+          "SR-05"
+        ],
+        "text": "推导估计实体(prism:core/DerivedEstimate);与承诺不可互换。"
+      },
+      {
+        "evidence_level": "ONTOLOGY_CANDIDATE",
+        "locator": "knowledge/public/cards.json#概念候选投影",
+        "publication_rights": "PUBLIC_BIBLIO_ONLY",
+        "source_refs": [
+          "SR-07"
+        ],
+        "text": "该概念由冻结本体登记为 CANDIDATE,仅在候选语义范围内使用;不宣称权威定义已冻结。"
+      }
+    ],
+    "concepts": [
+      "estimate"
+    ],
+    "limitations": [
+      "仅为候选本体概念,不升级为权威定义;开放语义冲突保持原状。"
+    ],
+    "source_refs": [
+      {
+        "locator": "DOI 10.1006/knac.1993.1008 (书目级)",
+        "sr_id": "SR-05"
+      },
+      {
+        "locator": "W3C SHACL Recommendation Abstract",
+        "sr_id": "SR-07"
+      }
+    ],
+    "status": "CANDIDATE",
+    "summary": "推导估计实体(prism:core/DerivedEstimate);与承诺不可互换。",
+    "title": "概念卡 · estimate",
+    "type": "CONCEPT"
+  },
+  {
+    "card_id": "E-C15",
+    "claims": [
+      {
+        "evidence_level": "ONTOLOGY_CANDIDATE",
+        "locator": "knowledge/public/cards.json#概念候选投影",
+        "publication_rights": "PUBLIC_BIBLIO_ONLY",
+        "source_refs": [
+          "SR-05"
+        ],
+        "text": "覆盖承诺(§34 CoverageCommitment);须可引用承诺对象,与估计不可互换。"
+      },
+      {
+        "evidence_level": "ONTOLOGY_CANDIDATE",
+        "locator": "knowledge/public/cards.json#概念候选投影",
+        "publication_rights": "PUBLIC_BIBLIO_ONLY",
+        "source_refs": [
+          "SR-07"
+        ],
+        "text": "该概念由冻结本体登记为 CANDIDATE,仅在候选语义范围内使用;不宣称权威定义已冻结。"
+      }
+    ],
+    "concepts": [
+      "commitment"
+    ],
+    "limitations": [
+      "仅为候选本体概念,不升级为权威定义;开放语义冲突保持原状。"
+    ],
+    "source_refs": [
+      {
+        "locator": "DOI 10.1006/knac.1993.1008 (书目级)",
+        "sr_id": "SR-05"
+      },
+      {
+        "locator": "W3C SHACL Recommendation Abstract",
+        "sr_id": "SR-07"
+      }
+    ],
+    "status": "CANDIDATE",
+    "summary": "覆盖承诺(§34 CoverageCommitment);须可引用承诺对象,与估计不可互换。",
+    "title": "概念卡 · commitment",
+    "type": "CONCEPT"
+  },
+  {
+    "card_id": "E-K01",
+    "claims": [
+      {
+        "evidence_level": "SCENARIO_DOCUMENT",
+        "locator": "docs/scenarios/main-fmcg-10-20.md",
+        "publication_rights": "PUBLIC_BIBLIO_ONLY",
+        "source_refs": [
+          "SR-30"
+        ],
+        "text": "快消外勤 10–20 名业代主场景采用合成数据与 toy 目标,结果 516 运行/111 成功/405 未找到可行解,不构成产品成功率。"
+      }
+    ],
+    "concepts": [
+      "territory",
+      "assignment",
+      "coverage"
+    ],
+    "limitations": [
+      "合成数据研究证据,非客户交付承诺;非真实地理数据。"
+    ],
+    "source_refs": [
+      {
+        "locator": "arXiv:1709.08242 Abstract",
+        "sr_id": "SR-30"
+      }
+    ],
+    "status": "CANDIDATE",
+    "summary": "主场景以合成门店网点、双指标与显式连通性开展固定单元分区研究,结果受预算与合成数据边界限制。",
+    "title": "主场景案例卡 · 快消外勤 10–20 名业代",
+    "type": "CASE"
+  },
+  {
+    "card_id": "E-M01",
+    "claims": [
+      {
+        "evidence_level": "FULL_READ",
+        "locator": "arXiv:2106.09685 / 2412.08287 Abstract",
+        "publication_rights": "PUBLIC_BIBLIO_ONLY",
+        "source_refs": [
+          "SR-19",
+          "SR-14"
+        ],
+        "text": "LoRA 冻结预训练权重并注入低秩可训练矩阵;DistrictNet 将组合优化层嵌入图神经网络用于分区;本阶段仅登记研究路线。"
+      }
+    ],
+    "concepts": [
+      "coverage",
+      "fact"
+    ],
+    "limitations": [
+      "仅规划,不训练模型、不创建 HF 仓库;许可与数据权利待审。"
+    ],
+    "source_refs": [
+      {
+        "locator": "arXiv:2106.09685 Abstract",
+        "sr_id": "SR-19"
+      },
+      {
+        "locator": "arXiv:2412.08287 Abstract",
+        "sr_id": "SR-14"
+      }
+    ],
+    "status": "RESEARCH_ONLY",
+    "summary": "记录 RAG、LoRA 与 GNN 作为后续研究路线,仅做规划与风险登记,不训练模型、不发布模型或数据集。",
+    "title": "RAG/LoRA/GNN 模型路线(仅规划,不训练)",
+    "type": "MODEL_ROUTE"
+  },
+  {
+    "card_id": "E-T01",
+    "claims": [
+      {
+        "evidence_level": "OWNED_SYNTHETIC",
+        "locator": "benchmark/tb00/cqs.json",
+        "publication_rights": "PUBLIC_BIBLIO_ONLY",
+        "source_refs": [
+          "SR-07"
+        ],
+        "text": "TB00 以 CQ 用例检验概念身份、语义守卫与可执行判定;不将未决语义强行判定。"
+      }
+    ],
+    "concepts": [
+      "scu",
+      "dscu"
+    ],
+    "limitations": [
+      "CQ 执行结果不代表正式本体冻结;C01-C03 OPEN、C04 BLOCKED。"
+    ],
+    "source_refs": [
+      {
+        "locator": "DOI 10.1006/knac.1993.1008 (书目级)",
+        "sr_id": "SR-05"
+      },
+      {
+        "locator": "W3C SHACL Recommendation Abstract",
+        "sr_id": "SR-07"
+      }
+    ],
+    "status": "CANDIDATE",
+    "summary": "跟踪 TB00 CQ 套件与本体概念、语义守卫及开放语义合同的映射关系。",
+    "title": "TB00 本体与能力问题跟踪",
+    "type": "TRACK"
+  },
+  {
+    "card_id": "E-T02",
+    "claims": [
+      {
+        "evidence_level": "OWNED_SYNTHETIC",
+        "locator": "benchmark/tb02/contract.json",
+        "publication_rights": "PUBLIC_BIBLIO_ONLY",
+        "source_refs": [
+          "SR-30"
+        ],
+        "text": "TB02 合同将片区划分、双指标与显式邻接/连通约束写入机器可检查合同,oracle 与 evaluator 不共享关键判定。"
+      }
+    ],
+    "concepts": [
+      "territory",
+      "assignment"
+    ],
+    "limitations": [
+      "非真实地理数据;不声称生产最优。"
+    ],
+    "source_refs": [
+      {
+        "locator": "arXiv:1709.08242 Abstract",
+        "sr_id": "SR-30"
+      }
+    ],
+    "status": "CANDIDATE",
+    "summary": "跟踪 TB02 固定单元分区合同、独立 oracle 与 evaluator 的边界和可复算证据。",
+    "title": "TB02 数学合同、独立 oracle 与 evaluator 跟踪",
+    "type": "TRACK"
+  },
+  {
+    "card_id": "E-T03",
+    "claims": [
+      {
+        "evidence_level": "BENCHMARK_FROZEN",
+        "locator": "冻结基准报告汇总(公开事实表)",
+        "publication_rights": "PUBLIC_BIBLIO_ONLY",
+        "source_refs": [
+          "SR-30"
+        ],
+        "text": "TB08 冻结报告记录 516 计划运行、111 成功、405 未找到可行解、0 错误,全部失败计入分母。"
+      }
+    ],
+    "concepts": [
+      "territory",
+      "valid_time"
+    ],
+    "limitations": [
+      "public_test 为已曝光公开复算集,非独立确认样本;不主张全成本等价。"
+    ],
+    "source_refs": [
+      {
+        "locator": "arXiv:1709.08242 Abstract",
+        "sr_id": "SR-30"
+      }
+    ],
+    "status": "CANDIDATE",
+    "summary": "跟踪 TB08 预注册基准、两种传统基线与冻结报告中的失败分母和操作预算口径。",
+    "title": "TB08 预注册基准与冻结实测跟踪",
+    "type": "TRACK"
+  }
+]

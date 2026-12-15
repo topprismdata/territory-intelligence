@@ -1,0 +1,21 @@
+{
+  "benchmark": {
+    "attempted": 516,
+    "data_type": "SYNTHETIC",
+    "error": 0,
+    "no_feasible_found": 405,
+    "not_run": 0,
+    "ok": 111,
+    "paired_both_ok": 43,
+    "planned": 516
+  },
+  "counts_consistency": true,
+  "evaluation_scope": {
+    "budget_unit": "CANDIDATE_EVALUATIONS",
+    "fixed_target_comparison": false,
+    "full_cost_equivalence_claimed": false,
+    "public_test": "EXPOSED_RECOMPUTATION_SET",
+    "wall_clock_measured": false
+  },
+  "schema_version": "TI-PUBLIC-FACTS@1"
+}

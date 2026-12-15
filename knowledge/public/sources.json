@@ -1,0 +1,182 @@
+[
+  {
+    "locator": "ISBN 1-4039-0305-0",
+    "publication_rights": "PUBLIC_BIBLIO_ONLY",
+    "sr_id": "SR-01",
+    "title": "Zoltners, Sinha & Lorimer, Sales Force Design for Strategic Advantage (2004), Ch3-10"
+  },
+  {
+    "locator": "https://doi.org/10.1287/mnsc.29.11.1237",
+    "publication_rights": "PUBLIC_BIBLIO_ONLY",
+    "sr_id": "SR-02",
+    "title": "SCU / sales territory alignment 综述"
+  },
+  {
+    "locator": "https://doi.org/10.1287/mksc.1050.0133",
+    "publication_rights": "PUBLIC_BIBLIO_ONLY",
+    "sr_id": "SR-03",
+    "title": "SCU / sales territory alignment 实践综述"
+  },
+  {
+    "locator": "https://doi.org/10.1068/a231025",
+    "publication_rights": "PUBLIC_BIBLIO_ONLY",
+    "sr_id": "SR-04",
+    "title": "MAUP"
+  },
+  {
+    "locator": "https://doi.org/10.1006/knac.1993.1008",
+    "publication_rights": "PUBLIC_BIBLIO_ONLY",
+    "sr_id": "SR-05",
+    "title": "企业本体（Gruber 规范文义）"
+  },
+  {
+    "locator": "https://eil.mie.utoronto.ca/theory/enterprise-modelling/entmethod/",
+    "publication_rights": "PUBLIC_BIBLIO_ONLY",
+    "sr_id": "SR-06",
+    "title": "CQ（Conceptual Modeling）方法页"
+  },
+  {
+    "locator": "https://www.w3.org/TR/shacl/",
+    "publication_rights": "PUBLIC_BIBLIO_ONLY",
+    "sr_id": "SR-07",
+    "title": "W3C SHACL"
+  },
+  {
+    "locator": "https://www.w3.org/TR/prov-o/",
+    "publication_rights": "PUBLIC_BIBLIO_ONLY",
+    "sr_id": "SR-08",
+    "title": "W3C PROV-O"
+  },
+  {
+    "locator": "https://doi.org/10.1145/3580305.3599915",
+    "publication_rights": "PUBLIC_BIBLIO_ONLY",
+    "sr_id": "SR-09",
+    "title": "京东 E-partition"
+  },
+  {
+    "locator": "https://doi.org/10.1145/3534678.3539027",
+    "publication_rights": "PUBLIC_BIBLIO_ONLY",
+    "sr_id": "SR-10",
+    "title": "MetaSTP"
+  },
+  {
+    "locator": "https://doi.org/10.1287/inte.2023.0084",
+    "publication_rights": "PUBLIC_BIBLIO_ONLY",
+    "sr_id": "SR-11",
+    "title": "美团配送超脑"
+  },
+  {
+    "locator": "https://arxiv.org/abs/2406.14635",
+    "publication_rights": "PUBLIC_BIBLIO_ONLY",
+    "sr_id": "SR-12",
+    "title": "Skilled Courier"
+  },
+  {
+    "locator": "https://github.com/meituan/Meituan-INFORMS-TSL-Research-Challenge/blob/main/License.txt",
+    "publication_rights": "PUBLIC_BIBLIO_ONLY",
+    "sr_id": "SR-13",
+    "title": "美团 TSL 赛题许可文本"
+  },
+  {
+    "locator": "https://arxiv.org/abs/2412.08287",
+    "publication_rights": "PUBLIC_BIBLIO_ONLY",
+    "sr_id": "SR-14",
+    "title": "DistrictNet"
+  },
+  {
+    "locator": "https://doi.org/10.1016/j.ejor.2020.07.063",
+    "publication_rights": "PUBLIC_BIBLIO_ONLY",
+    "sr_id": "SR-15",
+    "title": "ML4OR 综述"
+  },
+  {
+    "locator": "https://doi.org/10.1016/j.cor.2024.106756",
+    "publication_rights": "PUBLIC_BIBLIO_ONLY",
+    "sr_id": "SR-16",
+    "title": "DTDP / 配送分区 VNS"
+  },
+  {
+    "locator": "https://doi.org/10.1007/s101070100263",
+    "publication_rights": "PUBLIC_BIBLIO_ONLY",
+    "sr_id": "SR-17",
+    "title": "performance profiles 基准方法"
+  },
+  {
+    "locator": "https://doi.org/10.1111/ecog.02881",
+    "publication_rights": "PUBLIC_BIBLIO_ONLY",
+    "sr_id": "SR-18",
+    "title": "空间依赖验证（Roberts et al.）"
+  },
+  {
+    "locator": "https://arxiv.org/abs/2106.09685",
+    "publication_rights": "PUBLIC_BIBLIO_ONLY",
+    "sr_id": "SR-19",
+    "title": "LoRA（Hu et al.）"
+  },
+  {
+    "locator": "https://huggingface.co/docs/hub/en/repositories",
+    "publication_rights": "PUBLIC_BIBLIO_ONLY",
+    "sr_id": "SR-20",
+    "title": "HF Hub repositories 文档"
+  },
+  {
+    "locator": "https://huggingface.co/docs/hub/en/datasets-adding",
+    "publication_rights": "PUBLIC_BIBLIO_ONLY",
+    "sr_id": "SR-21",
+    "title": "HF Hub datasets-adding 文档"
+  },
+  {
+    "locator": "https://huggingface.co/docs/hub/en/eval-results",
+    "publication_rights": "PUBLIC_BIBLIO_ONLY",
+    "sr_id": "SR-22",
+    "title": "HF Hub eval-results 文档"
+  },
+  {
+    "locator": "https://huggingface.co/docs/hub/en/model-cards",
+    "publication_rights": "PUBLIC_BIBLIO_ONLY",
+    "sr_id": "SR-23",
+    "title": "HF Hub model-cards 文档"
+  },
+  {
+    "locator": "https://huggingface.co/docs/peft/main/developer_guides/checkpoint",
+    "publication_rights": "PUBLIC_BIBLIO_ONLY",
+    "sr_id": "SR-24",
+    "title": "HF PEFT checkpoint 文档（§9 带 /main/，§10 不带）"
+  },
+  {
+    "locator": "https://huggingface.co/docs/hub/en/datasets-gated",
+    "publication_rights": "PUBLIC_BIBLIO_ONLY",
+    "sr_id": "SR-25",
+    "title": "HF Hub datasets-gated 文档"
+  },
+  {
+    "locator": "https://huggingface.co/docs/hub/en/storage-limits",
+    "publication_rights": "PUBLIC_BIBLIO_ONLY",
+    "sr_id": "SR-26",
+    "title": "HF Hub storage-limits 文档"
+  },
+  {
+    "locator": "https://huggingface.co/datasets/Cainiao-AI/LaDe",
+    "publication_rights": "PUBLIC_BIBLIO_ONLY",
+    "sr_id": "SR-27",
+    "title": "LaDe 数据集（菜鸟）"
+  },
+  {
+    "locator": "https://doi.org/10.1145/3458723",
+    "publication_rights": "PUBLIC_BIBLIO_ONLY",
+    "sr_id": "SR-28",
+    "title": "Gebru et al., Datasheets for Datasets"
+  },
+  {
+    "locator": "https://doi.org/10.1126/science.aaa9375",
+    "publication_rights": "PUBLIC_BIBLIO_ONLY",
+    "sr_id": "SR-29",
+    "title": "Dwork et al., The reusable holdout"
+  },
+  {
+    "locator": "https://arxiv.org/abs/1709.08242",
+    "publication_rights": "PUBLIC_BIBLIO_ONLY",
+    "sr_id": "SR-30",
+    "title": "Beiranvand et al., Best practices for comparing optimization algorithms"
+  }
+]
